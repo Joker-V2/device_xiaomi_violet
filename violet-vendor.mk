@@ -826,7 +826,6 @@ PRODUCT_PACKAGES += \
     adsprpcd \
     cdsprpcd \
     cnd \
-    cnss-daemon \
     dpmQmiMgr \
     dspservice \
     hvdcp_opti \
@@ -845,7 +844,6 @@ PRODUCT_PACKAGES += \
     imsdatadaemon \
     imsqmidaemon \
     imsrcsd \
-    irsc_util \
     loc_launcher \
     lowi-server \
     msm_irqbalance \
